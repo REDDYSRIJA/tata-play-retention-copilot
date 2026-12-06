@@ -1,0 +1,6 @@
+metric,value
+total_tickets,150
+successful_extractions,146
+validation_retries,28
+unreadable_tickets,4
+failed_extractions,0

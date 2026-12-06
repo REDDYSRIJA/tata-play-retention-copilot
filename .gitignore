@@ -1,0 +1,20 @@
+
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Local vector database (recreated by build_rag.py)
+data/chroma_db/
+
+# Log files
+*.log
+
+# Pytest cache
+.pytest_cache/

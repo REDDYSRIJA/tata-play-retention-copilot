@@ -1,0 +1,4 @@
+prompt,tickets_classified,correct_predictions,incorrect_predictions,accuracy,accuracy_percentage
+basic,150,126,24,0.84,84.0
+detailed,150,126,24,0.84,84.0
+few_shot,150,126,24,0.84,84.0

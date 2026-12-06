@@ -1,0 +1,481 @@
+subscriber_id,risk_band,churn_probability,predicted_churn,priority_level,priority_score,tenure_months,failed_recharges_6m,closure_request_logged,has_requested_closure,retention_qualifier,recommended_action,previous_offer_within_180_days,offer_eligibility,predicted_next_cycle_recharge_inr,expected_revenue_at_risk_inr
+TP01861,High,0.9911816613261477,1,High Priority,109.12,19,3.0,Yes,True,True,Auto-renew setup call and 7-day grace extension,Unknown,Pending 180-day offer-history verification,558.3723529450324,553.4484364306473
+TP01339,High,0.990606489124566,1,High Priority,109.06,3,2.0,Yes,True,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,361.4462941326571,358.05104443783665
+TP00532,High,0.9870303586341613,1,High Priority,108.7,6,2.0,Yes,True,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,360.8982227005615,356.21750218256665
+TP01609,High,0.9823840348862517,1,High Priority,108.24,14,2.0,Yes,True,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,305.72594877300185,300.340291125049
+TP00798,High,0.9821669765769762,1,High Priority,108.22,13,3.0,Yes,True,True,Auto-renew setup call and 7-day grace extension,Unknown,Pending 180-day offer-history verification,975.5763576397931,958.1788816030544
+TP01789,High,0.9715400042926187,1,High Priority,107.15,11,2.0,Yes,True,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,289.79331361752264,281.54579715594014
+TP01067,High,0.9690054338800963,1,High Priority,106.9,2,1.0,Yes,True,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,579.3911336825222,561.4331568803133
+TP01906,High,0.9666827187380899,1,High Priority,106.67,3,1.0,Yes,True,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,319.5783929665572,308.9309097628612
+TP02346,High,0.9635531088342952,1,High Priority,106.36,52,4.0,Yes,True,True,Auto-renew setup call and 7-day grace extension,Unknown,Pending 180-day offer-history verification,1014.225719024274,977.2603446255376
+TP00437,High,0.9625531169636546,1,High Priority,106.26,1,0.0,Yes,True,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,702.0865653309206,675.7956118375841
+TP01191,High,0.9618392129356698,1,High Priority,106.18,38,2.0,Yes,True,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,481.43394328441775,463.06204508920024
+TP01490,High,0.9559854461648717,1,High Priority,105.6,5,2.0,Yes,True,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,487.5863385611988,466.1254434133238
+TP01761,High,0.9540094253759296,1,High Priority,105.4,19,4.0,Yes,True,True,Auto-renew setup call and 7-day grace extension,Unknown,Pending 180-day offer-history verification,302.6241256513995,288.70626821758475
+TP02113,High,0.9522652869328899,1,High Priority,105.23,50,3.0,Yes,True,True,Auto-renew setup call and 7-day grace extension,Unknown,Pending 180-day offer-history verification,625.3275002078667,595.477671412471
+TP01409,High,0.9512796541594063,1,High Priority,105.13,2,0.0,Yes,True,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,581.178431833934,552.8632176398909
+TP01634,High,0.9500049879722641,1,High Priority,105.0,0,0.0,Yes,True,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,525.83486753494,499.5457470079278
+TP00986,High,0.9342891641799435,1,High Priority,103.43,0,0.0,Yes,True,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,906.5055787218059,846.938339468452
+TP00506,High,0.9337227594079458,1,High Priority,103.37,1,0.0,Yes,True,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,578.6853494212145,540.3316812905277
+TP01400,High,0.9326729841452827,1,High Priority,103.27,23,2.0,Yes,True,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,397.25631440509665,370.51023222675815
+TP00909,High,0.9192612380959069,1,High Priority,101.93,27,5.0,Yes,True,True,Auto-renew setup call and 7-day grace extension,Unknown,Pending 180-day offer-history verification,1137.4123911716913,1045.5791229341148
+TP02292,High,0.9179544879298233,1,High Priority,101.8,2,0.0,Yes,True,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,511.1177224938847,469.1828072237314
+TP00453,High,0.90963789069925,1,High Priority,100.96,6,1.0,Yes,True,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,1038.3954669204322,944.5638622411649
+TP00834,High,0.9085879677269362,1,High Priority,100.86,10,2.0,Yes,True,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,727.2524263941955,660.7728041219854
+TP00878,High,0.9045764679082307,1,High Priority,100.46,1,1.0,Yes,True,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,373.8543672362538,338.179863026637
+TP00241,High,0.9043167460193046,1,High Priority,100.43,13,2.0,Yes,True,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,639.2880302974369,578.1188713276687
+TP00284,High,0.9007967717720394,1,High Priority,100.08,0,0.0,Yes,True,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,563.759079215416,507.8323586144242
+TP01941,High,0.8962194805683,1,High Priority,99.62,14,0.0,Yes,True,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,358.7123574222109,321.48500264236424
+TP01274,High,0.8890940544885745,1,High Priority,98.91,44,2.0,Yes,True,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,552.5541165627903,491.27257981916364
+TP00763,High,0.8868480861437764,1,High Priority,98.68,12,2.0,Yes,True,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,373.5028094107989,331.2402516952907
+TP02228,High,0.8853185207575002,1,High Priority,98.53,22,1.0,Yes,True,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,1195.3632193447888,1058.2771971182517
+TP00371,High,0.8843289433557031,1,High Priority,98.43,6,1.0,Yes,True,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,275.4408498323457,243.58031568923516
+TP01077,High,0.8776393359099331,1,High Priority,97.76,6,3.0,Yes,True,True,Auto-renew setup call and 7-day grace extension,Unknown,Pending 180-day offer-history verification,395.1717492663137,346.81827159645417
+TP00188,High,0.8773785754136886,1,High Priority,97.74,38,3.0,Yes,True,True,Auto-renew setup call and 7-day grace extension,Unknown,Pending 180-day offer-history verification,783.2725679105263,687.2265697939592
+TP02390,High,0.8746327107173908,1,High Priority,97.46,12,2.0,Yes,True,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,310.9994304388141,272.0102748762646
+TP00410,High,0.8738125111550347,1,High Priority,97.38,13,2.0,Yes,True,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,252.8340545069134,220.9295600741949
+TP00784,High,0.8690466479010787,1,High Priority,96.9,6,0.0,Yes,True,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,503.20749999516624,437.3107910694813
+TP01373,High,0.8685247109079076,1,High Priority,96.85,38,2.0,Yes,True,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,699.6598457548434,607.6718652680967
+TP00061,High,0.8665881974332673,1,High Priority,96.66,0,0.0,Yes,True,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,862.2263714854136,747.1951970449712
+TP01620,High,0.8625863990144556,1,High Priority,96.26,5,1.0,Yes,True,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,895.6408940379249,772.5676535982612
+TP02304,High,0.8552955069204035,1,High Priority,95.53,30,3.0,Yes,True,True,Auto-renew setup call and 7-day grace extension,Unknown,Pending 180-day offer-history verification,329.6102248363416,281.914144337547
+TP00704,High,0.8500526681609779,1,High Priority,95.01,4,1.0,Yes,True,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,695.5322862115349,591.2390756862202
+TP00093,High,0.949056752912189,1,High Priority,94.91,5,2.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,360.64252644744766,342.27022511226295
+TP00250,High,0.8431244135775139,1,High Priority,94.31,30,2.0,Yes,True,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,330.6099593693545,278.7453281161727
+TP00831,High,0.8426803553144802,1,High Priority,94.27,3,1.0,Yes,True,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,502.15545703453654,423.1565389569684
+TP00667,High,0.9395266899321981,1,High Priority,93.95,7,1.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,584.848482391355,549.4807587730193
+TP00119,High,0.938110712617842,1,High Priority,93.81,13,2.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,380.4523389414574,356.9064148014954
+TP02317,High,0.8354261243046032,1,High Priority,93.54,34,2.0,Yes,True,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,1115.5972637266855,931.9990983200051
+TP01076,High,0.9351201641759416,1,High Priority,93.51,0,0.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,416.7547935951709,389.71581100782686
+TP01662,High,0.8342294463779437,1,High Priority,93.42,15,2.0,Yes,True,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,780.4896394881291,651.1074398539029
+TP00268,High,0.9280296615342418,1,High Priority,92.8,7,3.0,No,False,True,Auto-renew setup call and 7-day grace extension,Unknown,Pending 180-day offer-history verification,326.6695835847325,303.15906308767103
+TP01579,High,0.8252470159608972,1,High Priority,92.52,6,2.0,Yes,True,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,488.0600516138968,402.7701012040898
+TP01158,High,0.8207178092627726,1,High Priority,92.07,2,1.0,Yes,True,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,559.8785881758836,459.5023283408452
+TP00902,High,0.817254379228035,1,High Priority,91.73,5,1.0,Yes,True,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,402.24873315034836,328.73953870605146
+TP00828,High,0.9128076442080042,1,High Priority,91.28,8,2.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,541.1698103544543,493.9839397061418
+TP00192,High,0.8034588308500229,1,High Priority,90.35,38,1.0,Yes,True,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,237.640931129359,190.93470468730558
+TP01224,High,0.802941576707392,1,High Priority,90.29,3,0.0,Yes,True,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,382.03703681373383,306.7534206998394
+TP02029,High,0.8014292953009037,1,High Priority,90.14,0,0.0,Yes,True,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,385.5089986717908,308.9582051376903
+TP02153,High,0.8965776848848798,1,High Priority,89.66,0,0.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,408.21724947657,365.9984764657765
+TP00814,High,0.7952000043530654,1,High Priority,89.52,10,1.0,Yes,True,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,541.9581615192149,430.96513239925895
+TP00473,High,0.8947211771441353,1,High Priority,89.47,5,1.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,401.5267448222301,359.2544817821986
+TP00935,High,0.8926883097552126,1,High Priority,89.27,15,2.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,226.26736261438253,201.98622948500292
+TP01042,High,0.7919499441358405,1,High Priority,89.19,10,1.0,Yes,True,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,229.47579992388842,181.73334693025075
+TP00451,High,0.884365942897408,1,High Priority,88.44,11,1.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,241.43433177812847,213.5163004707702
+TP01828,High,0.7790643296988462,1,High Priority,87.91,9,1.0,Yes,True,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,664.9945418151137,518.073526972583
+TP02047,High,0.7727726359166738,1,High Priority,87.28,16,1.0,Yes,True,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,345.07777770312464,266.6666638719116
+TP00528,High,0.7686698678063942,1,High Priority,86.87,3,1.0,Yes,True,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,427.64256116020533,328.7159509554029
+TP01854,High,0.7666428837593194,1,High Priority,86.66,5,1.0,Yes,True,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,252.68044593972888,193.71566574482458
+TP01027,High,0.8665473795626365,1,High Priority,86.65,30,1.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,230.15542997138778,199.44058473381796
+TP00742,High,0.8653460885056765,1,High Priority,86.53,25,3.0,No,False,True,Auto-renew setup call and 7-day grace extension,Unknown,Pending 180-day offer-history verification,513.6008547596064,444.4424907193974
+TP00685,High,0.8611720911442518,1,High Priority,86.12,30,1.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,805.3695458224543,693.5617759198192
+TP01526,High,0.7565715846141522,1,High Priority,85.66,28,2.0,Yes,True,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,332.42009501890874,251.49959804604282
+TP01015,High,0.8502787308588914,1,High Priority,85.03,16,2.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,1196.332120836904,1017.2157573909287
+TP01087,High,0.8494528633587294,1,High Priority,84.95,3,0.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,270.5062058881618,229.782271148005
+TP00161,High,0.8481581606390054,1,High Priority,84.82,23,1.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,418.15506176690405,354.661628050107
+TP01185,High,0.7415403325711646,1,High Priority,84.15,10,0.0,Yes,True,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,268.6732327404651,199.23203835933438
+TP01102,High,0.7373689873136006,1,High Priority,83.74,21,1.0,Yes,True,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,1290.8405941928377,951.8258217232591
+TP01434,High,0.7325564323703141,1,High Priority,83.26,0,0.0,Yes,True,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,372.92977862900017,273.19210815711136
+TP01454,High,0.8251546695530722,1,High Priority,82.52,2,0.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,356.88601770584614,294.48616400817934
+TP01624,High,0.7243756607828858,1,High Priority,82.44,8,2.0,Yes,True,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,894.6191095531311,648.0403086315463
+TP00182,High,0.8223780354130692,1,High Priority,82.24,2,1.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,656.7172164550865,540.0698142902734
+TP01115,High,0.8220861797395125,1,High Priority,82.21,0,0.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,418.6890668824353,344.1984954920825
+TP01150,High,0.8138486812802345,1,High Priority,81.38,6,2.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,361.12697719350524,293.9027141636515
+TP02393,High,0.805082541310415,1,High Priority,80.51,26,2.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,507.041265588399,408.2100706491574
+TP01950,High,0.7031708821680742,1,High Priority,80.32,16,2.0,Yes,True,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,458.5070434734719,322.40880223951683
+TP01358,High,0.7018034848122816,1,High Priority,80.18,5,1.0,Yes,True,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,240.45080131192617,168.74921028661532
+TP01548,High,0.7979417901866647,1,High Priority,79.79,34,2.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,1321.4751162233665,1054.4602199264039
+TP02323,High,0.7976139767848002,1,High Priority,79.76,5,0.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,259.1890500628297,206.73280895968827
+TP00904,High,0.7945934073082241,1,High Priority,79.46,2,1.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,708.6669986641148,563.1021251154117
+TP01826,High,0.6932700897813162,1,High Priority,79.33,36,2.0,Yes,True,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,747.8162273151022,518.438623050666
+TP00724,High,0.7920553630541914,1,High Priority,79.21,12,2.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,650.8306239000467,515.4938860999374
+TP01207,High,0.7913191514457804,1,High Priority,79.13,23,1.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,390.1008678796368,308.6942877487767
+TP01328,High,0.7877968897090777,1,High Priority,78.78,41,3.0,No,False,True,Auto-renew setup call and 7-day grace extension,Unknown,Pending 180-day offer-history verification,700.9111722789426,552.1756414836944
+TP00327,High,0.6841958573128132,1,High Priority,78.42,14,0.0,Yes,True,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,273.11679250725956,186.86537799603016
+TP00653,High,0.7782410218785186,1,High Priority,77.82,1,0.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,666.9112876560572,519.0177220077686
+TP01107,High,0.7761395913195543,1,High Priority,77.61,21,1.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,363.76371802641137,282.3314234459005
+TP01833,High,0.7688307495493752,1,High Priority,76.88,4,0.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,662.4121027459801,509.2827934647696
+TP02311,High,0.6665147180710218,1,High Priority,76.65,26,0.0,Yes,True,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,547.930794015003,365.20393869534087
+TP00728,High,0.6663693105561872,1,High Priority,76.64,34,1.0,Yes,True,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,204.29120562449867,136.13338984468945
+TP00055,High,0.7636671536732009,1,High Priority,76.37,2,1.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,385.67682889531886,294.5287261601943
+TP00630,High,0.7636056689751446,1,High Priority,76.36,0,0.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,445.20676706301526,339.96241119541514
+TP00468,High,0.7631074426919292,1,High Priority,76.31,3,0.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,372.5266999222901,284.2778973121625
+TP00938,High,0.7576223238353404,1,High Priority,75.76,3,1.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,260.0908011719408,197.05059719208128
+TP01320,High,0.6510885162904166,1,High Priority,75.11,10,2.0,Yes,True,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,587.9091570186466,382.78090075682024
+TP01430,High,0.6508733571722658,1,High Priority,75.09,33,1.0,Yes,True,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,973.99908074521,633.9500515673357
+TP00149,High,0.7478597979165225,1,High Priority,74.79,14,1.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,546.5781673513363,408.76383778095357
+TP00715,High,0.7469596288068601,1,High Priority,74.7,17,0.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,381.210431630382,284.748802507933
+TP00705,High,0.7463727784590304,1,High Priority,74.64,36,1.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,659.0970552450849,491.93210039743906
+TP02209,High,0.7440592225727228,1,High Priority,74.41,11,1.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,604.0456022395695,449.4457012008462
+TP02339,High,0.7434064421715222,1,High Priority,74.34,6,2.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,567.2661059099531,421.70927755901215
+TP00030,High,0.7387093658324608,1,High Priority,73.87,0,0.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,368.23131015545357,272.0159176045913
+TP01540,High,0.7309233978079078,1,High Priority,73.09,29,2.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,648.1240471932028,473.72903077546863
+TP01658,High,0.7224904346703337,1,High Priority,72.25,21,1.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,396.4002382922704,286.3953804672063
+TP01927,High,0.7223970470527976,1,High Priority,72.24,22,1.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,337.693576684721,243.9488426057399
+TP00447,High,0.7203561472112162,1,High Priority,72.04,1,0.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,1058.6137966883784,762.5789559670781
+TP00738,High,0.7156229101052104,1,High Priority,71.56,1,0.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,511.7450441137672,366.2164777006134
+TP00822,High,0.7146526730970613,1,High Priority,71.47,19,2.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,344.37531015748283,246.10873595267466
+TP01021,High,0.612708543448434,1,High Priority,71.27,7,0.0,Yes,True,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,265.6607622787626,162.7726187072213
+TP00171,High,0.6090469328052157,1,High Priority,70.9,19,1.0,Yes,True,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,906.0876146911748,551.8498825804542
+TP01692,High,0.7083627361174653,1,High Priority,70.84,19,1.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,419.7625971373229,297.34418182796736
+TP02004,High,0.7079717444847096,1,High Priority,70.8,20,2.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,622.6932885442649,440.8492537696038
+TP00587,High,0.7057463398038245,1,High Priority,70.57,11,0.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,261.24746098780423,184.37443937518526
+TP00988,High,0.7029988491488293,1,High Priority,70.3,18,2.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,336.11219552811053,236.28648664114797
+TP01857,High,0.5905645099492932,1,High Priority,69.06,11,0.0,Yes,True,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,703.8028218186008,415.6409685682317
+TP02051,High,0.6864058714402457,1,High Priority,68.64,22,1.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,796.8843101314701,546.9860693328508
+TP02396,High,0.5823813984724836,1,High Priority,68.24,26,1.0,Yes,True,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,478.74489402389486,278.81212089319683
+TP00699,High,0.6792368967265304,1,High Priority,67.92,29,1.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,339.0756742778621,230.31270875195088
+TP01436,High,0.6740828962060491,1,High Priority,67.41,4,0.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,258.5617284429472,174.29203875686383
+TP01504,High,0.6716268553421487,1,High Priority,67.16,3,0.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,884.113716955764,593.7945154838583
+TP00424,High,0.5656948860242254,1,High Priority,66.57,2,0.0,Yes,True,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,375.08166139810504,212.18177769437813
+TP02293,High,0.562612670079599,1,High Priority,66.26,32,0.0,Yes,True,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,736.5742174155295,414.4059871719421
+TP01177,High,0.6607628074403887,1,High Priority,66.08,12,1.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,936.7243959761767,618.9526416831209
+TP01061,High,0.5605188391600043,1,High Priority,66.05,3,0.0,Yes,True,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,532.2303823932486,298.32515610474894
+TP00285,High,0.6584655368391835,1,High Priority,65.85,18,0.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,390.92415634732276,257.41008447264477
+TP01919,High,0.5581058885110892,1,High Priority,65.81,11,0.0,Yes,True,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,548.7566116519932,306.2642963223704
+TP00245,High,0.5574139738684072,1,High Priority,65.74,4,0.0,Yes,True,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,427.9921365751933,238.56879763280855
+TP01912,High,0.5568155822168842,1,High Priority,65.68,15,1.0,Yes,True,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,1116.700557653739,621.7962711718859
+TP00826,High,0.5546033696619725,1,High Priority,65.46,47,1.0,Yes,True,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,279.7046468181472,155.12513963545635
+TP01184,High,0.6535659557226053,1,High Priority,65.36,15,1.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,359.8657005224083,235.19597049371265
+TP00196,High,0.6517193837481432,1,High Priority,65.17,2,0.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,503.7596756892895,328.3099453973882
+TP00459,High,0.6489063153293848,1,High Priority,64.89,22,1.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,320.0434752552534,207.67823227309762
+TP02174,High,0.6341211804357375,1,High Priority,63.41,35,0.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,265.50715371157816,168.36370972571873
+TP00923,High,0.5307425958408447,1,High Priority,63.07,46,1.0,Yes,True,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,1298.8333835950089,689.3462015739626
+TP01303,High,0.6278027981506722,1,High Priority,62.78,6,0.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,627.6823905738506,394.06076115216655
+TP01657,High,0.6245609430243808,1,High Priority,62.46,34,2.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,985.76300786307,615.6690737895091
+TP01083,High,0.5223006373169791,1,High Priority,62.23,2,0.0,Yes,True,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,745.4800701852331,389.36471576485354
+TP01908,High,0.621669169485736,1,High Priority,62.17,5,2.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,394.5411109307653,245.2740447603085
+TP00189,High,0.6202592238145681,1,High Priority,62.03,19,0.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,384.54964000892994,238.52046123011047
+TP02279,High,0.6192069926557624,1,High Priority,61.92,18,0.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,876.6433276680112,542.8236785570493
+TP01377,High,0.6183149859399205,1,High Priority,61.83,3,0.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,353.2624296910717,218.42745424753716
+TP02055,High,0.6152400784967436,1,High Priority,61.52,16,0.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,330.3583673782683,203.24970787786185
+TP02307,High,0.5145189643403458,1,High Priority,61.45,13,0.0,Yes,True,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,1054.9522245698442,542.7929260142201
+TP00235,High,0.5103281962101073,1,High Priority,61.03,44,0.0,Yes,True,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,646.135472142166,329.7411500056776
+TP02341,High,0.6061501656247629,1,High Priority,60.62,16,0.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,403.81059352448233,244.76985814589875
+TP01425,High,0.5974206467533133,1,High Priority,59.74,4,0.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,548.1749650283957,327.49104214123906
+TP01346,High,0.5915073758046023,1,High Priority,59.15,5,1.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,277.8978278842589,164.378614913617
+TP00266,High,0.5910440159803113,1,High Priority,59.1,20,1.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,256.9247221430539,151.85381958005618
+TP01636,High,0.48686918927421646,1,High Priority,58.69,3,2.0,Yes,True,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,1106.7701782486374,538.8522993967941
+TP02337,High,0.5775629620719951,1,High Priority,57.76,2,0.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,576.5779467842891,333.0100668101232
+TP01163,High,0.573713766189662,1,High Priority,57.37,38,0.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,322.19655288846366,184.8485978109671
+TP01593,High,0.5669086130454379,1,High Priority,56.69,20,2.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,1113.534478624852,631.2722868554897
+TP00969,High,0.5642306073306009,1,High Priority,56.42,26,2.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,264.5825651043245,149.28558139790127
+TP01364,High,0.46151246570645865,1,High Priority,56.15,26,1.0,Yes,True,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,215.18774437111125,99.31182649452268
+TP01319,High,0.45916653471980273,1,High Priority,55.92,36,2.0,Yes,True,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,768.237157362184,352.7487933889858
+TP00910,High,0.4584585962886134,1,High Priority,55.85,26,1.0,Yes,True,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,393.5870513940373,180.44336709948468
+TP02344,High,0.5579595843637064,1,High Priority,55.8,40,0.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,335.7821408955991,187.352863770864
+TP01122,High,0.5525211142367822,1,High Priority,55.25,1,0.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,392.8430131141382,217.0540593259585
+TP00443,High,0.5520865382400615,1,High Priority,55.21,5,1.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,285.33102061461335,157.5274154236255
+TP00472,High,0.5518596575101482,1,High Priority,55.19,27,0.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,672.1499883405736,370.93246236107905
+TP00937,High,0.5517115568115563,1,High Priority,55.17,45,3.0,No,False,True,Auto-renew setup call and 7-day grace extension,Unknown,Pending 180-day offer-history verification,715.8070286691258,394.91901016369764
+TP01114,High,0.5515031118747732,1,High Priority,55.15,15,1.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,377.6686229726987,208.2854208269038
+TP00051,High,0.5402398037269003,1,High Priority,54.02,26,0.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,584.6002071159347,315.82430115101783
+TP01909,High,0.5350532693120379,1,High Priority,53.51,16,0.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,374.65283579533025,200.45922464931755
+TP01154,High,0.4330298534322882,1,High Priority,53.3,34,0.0,Yes,True,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,369.95768403744967,160.20272169488564
+TP00110,High,0.5299618073944188,1,High Priority,53.0,31,1.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,967.3991266295394,512.6845896203729
+TP00832,High,0.5294313036288789,1,High Priority,52.94,15,1.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,594.2085274312802,314.59259530533916
+TP02040,High,0.5288523252071343,1,High Priority,52.89,3,0.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,544.9632110032238,288.2050612914011
+TP00898,High,0.5210759471035529,1,High Priority,52.11,39,1.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,688.9625905717003,359.00183440106605
+TP00600,High,0.5210371329299553,1,High Priority,52.1,3,0.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,568.269157158632,296.0893323784558
+TP00722,High,0.520739171418627,1,High Priority,52.07,20,0.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,651.4122705236443,339.21588600440907
+TP00100,High,0.5206940503306938,1,High Priority,52.07,5,0.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,383.44197190501745,199.65595341801165
+TP00460,High,0.4193958062534974,1,High Priority,51.94,6,0.0,Yes,True,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,287.2807104223266,120.48432516864918
+TP01366,High,0.5175511300643679,1,High Priority,51.76,10,1.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,682.3854739541722,353.1693731844911
+TP01389,High,0.5142810956463895,1,High Priority,51.43,55,2.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,1069.5595970617733,550.0542814360396
+TP02121,High,0.4135842442270866,1,High Priority,51.36,22,1.0,Yes,True,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,297.57939847853095,123.07415061729426
+TP02306,High,0.5114589715909549,1,High Priority,51.15,25,1.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,1303.2890431665862,666.5788737037418
+TP00478,High,0.5036032806896183,1,High Priority,50.36,6,1.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,546.2547461501567,275.0956822534936
+TP01730,High,0.5003402328218887,1,High Priority,50.03,20,1.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,275.305974501276,137.7466553792254
+TP01440,High,0.4976419465244087,1,High Priority,49.76,26,1.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,733.7569262552687,365.14822505743894
+TP02333,High,0.492486200804342,1,High Priority,49.25,13,0.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,712.2946909409169,350.7953061945951
+TP00398,High,0.4898628107553435,1,High Priority,48.99,4,0.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,723.3830922733051,354.35847483389324
+TP01394,High,0.48921362532713314,1,High Priority,48.92,2,0.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,391.1529108402665,191.35733356942765
+TP02297,High,0.4865301374032885,1,High Priority,48.65,31,2.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,719.7910861138771,350.2000560286469
+TP00272,High,0.48470187830755124,1,High Priority,48.47,14,1.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,982.7612750947271,476.3462359663383
+TP00709,High,0.48024180566104424,1,High Priority,48.02,45,2.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,769.3381920347645,369.4683625067785
+TP00488,High,0.4739383297583987,1,High Priority,47.39,22,1.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,386.2323213051081,183.05030125805212
+TP01217,High,0.47338349314703354,1,High Priority,47.34,4,0.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,340.13435066982373,161.01398705937922
+TP02110,High,0.473083414697764,1,High Priority,47.31,5,0.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,342.591328721737,162.0742756375235
+TP01848,High,0.47296143593543605,1,High Priority,47.3,13,1.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,1197.6732222608496,566.4532469819121
+TP00014,High,0.3628240043570719,1,High Priority,46.28,30,1.0,Yes,True,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,793.2171580462827,287.7982256070887
+TP00752,High,0.46141870600488444,1,High Priority,46.14,39,0.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,382.16117445144397,176.3363146006922
+TP00438,High,0.45986799579514964,1,High Priority,45.99,11,0.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,696.647375293141,320.3658322520082
+TP00180,High,0.45883823551164116,1,High Priority,45.88,29,1.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,806.0378636115322,369.8409910950883
+TP02309,High,0.45278299853838416,1,High Priority,45.28,20,0.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,390.7771812114702,176.93726386930697
+TP01395,High,0.4526359008062146,1,High Priority,45.26,31,2.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,612.5644131220556,277.2686449353318
+TP00654,High,0.4521271085794488,1,High Priority,45.21,44,3.0,No,False,True,Auto-renew setup call and 7-day grace extension,Unknown,Pending 180-day offer-history verification,465.06753778075733,210.26964115097738
+TP00502,High,0.3492461920623241,1,High Priority,44.92,24,0.0,Yes,True,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,1064.0909360945193,371.62970743904475
+TP01944,High,0.4482252441950003,1,High Priority,44.82,1,0.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,509.30758684433044,228.28451748366635
+TP01748,High,0.4472146867041965,1,High Priority,44.72,37,0.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,515.136560919932,230.37663570168462
+TP01333,High,0.4449478806582471,1,High Priority,44.49,25,1.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,242.48637473875817,107.89379852851195
+TP00624,High,0.4422431740424449,1,High Priority,44.22,44,1.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,565.9665752202648,250.29485462734203
+TP01159,High,0.3418502148889743,1,High Priority,44.19,44,3.0,Yes,True,True,Auto-renew setup call and 7-day grace extension,Unknown,Pending 180-day offer-history verification,603.752439514226,206.39290118768062
+TP01625,High,0.44118377526255403,1,High Priority,44.12,7,0.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,618.2430953461386,272.75882283481656
+TP00218,High,0.4399276919428536,1,High Priority,43.99,24,1.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,492.05273582613563,216.46762438615852
+TP01085,High,0.43833723143147524,1,High Priority,43.83,25,1.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,334.9032272846304,146.800553445411
+TP01357,High,0.43403841037786445,1,High Priority,43.4,14,1.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,753.0635547671061,326.8585082246186
+TP02177,High,0.4298453836832409,1,High Priority,42.98,15,2.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,255.62108719133806,109.87754430128788
+TP00461,High,0.42941100423114503,1,High Priority,42.94,9,1.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,542.4841829995297,232.9486778013403
+TP01930,High,0.4282771152382634,1,High Priority,42.83,22,1.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,299.21308806275823,128.14611819705055
+TP00074,High,0.42149531897940606,1,High Priority,42.15,15,0.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,1309.673509651977,552.0212537096382
+TP00075,High,0.40933095786921325,1,High Priority,40.93,32,1.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,980.5795140784041,401.38155176464085
+TP00919,High,0.4082139673342808,1,High Priority,40.82,28,1.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,358.03272737471156,146.15396007714395
+TP00857,High,0.40790224917454626,1,High Priority,40.79,7,1.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,500.20924026411876,204.03647416162505
+TP01798,High,0.40683068034801095,1,High Priority,40.68,55,2.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,971.2087313451194,395.1175089330635
+TP01335,High,0.40639769269314857,1,High Priority,40.64,43,1.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,777.4617525059778,315.9586623756011
+TP00429,High,0.4003765301605197,1,High Priority,40.04,12,0.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,993.9388767619002,397.949798669574
+TP01140,High,0.39967220933895736,1,High Priority,39.97,8,0.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,337.8928602481904,135.04638597525383
+TP02355,High,0.39842558202021733,1,High Priority,39.84,30,0.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,616.9394603944227,245.80446357888667
+TP01587,High,0.39828566632633094,1,High Priority,39.83,35,0.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,1028.3299075340306,409.56906242548564
+TP00846,High,0.39545123335072946,1,High Priority,39.55,37,1.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,485.7533654135021,192.09176745703698
+TP01147,High,0.39030475504884155,1,High Priority,39.03,24,1.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,480.4765670320238,187.53228880214235
+TP00257,High,0.39004693506569726,1,High Priority,39.0,5,0.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,406.1924256506363,158.43411067193182
+TP00026,High,0.38703654950558164,1,High Priority,38.7,38,0.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,442.0090793544078,171.0736689234688
+TP00642,High,0.383047439712156,1,High Priority,38.3,15,1.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,1146.5803037110093,439.19464976088835
+TP01787,High,0.38084028648157764,1,High Priority,38.08,27,0.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,1108.3592502977729,422.10785440791045
+TP01431,High,0.37618398286090327,1,High Priority,37.62,12,1.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,648.8809340923334,244.09861418935725
+TP00612,High,0.3759847222026732,1,High Priority,37.6,22,0.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,1335.9101469119964,502.28180547443935
+TP00356,Low,0.2752959633164195,0,High Priority,37.53,5,0.0,Yes,True,True,Retention desk review required for closure request,Unknown,Pending 180-day offer-history verification,908.5273312150845,250.1139068461524
+TP01451,High,0.3743662413123669,1,High Priority,37.44,19,0.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,805.3695458224543,301.50316973700023
+TP01652,High,0.37436601421278104,1,High Priority,37.44,7,0.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,231.26309807530026,86.57704426094963
+TP00976,High,0.3712454412125716,1,High Priority,37.12,21,0.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,231.78911955561512,86.05065395769783
+TP02335,High,0.369422080456746,1,High Priority,36.94,5,1.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,506.19381624306027,186.99917271085113
+TP00953,High,0.3681889395896257,1,High Priority,36.82,40,2.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,1000.7455354187337,368.4634374848757
+TP01780,High,0.366698950700804,1,High Priority,36.67,3,0.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,530.6490012366382,194.58843194390488
+TP01818,High,0.35636427303527357,1,High Priority,35.64,21,1.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,243.3881258478694,86.73483253319365
+TP02061,High,0.35295758588827714,1,High Priority,35.3,2,0.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,547.3745140588521,193.19998705898126
+TP01743,High,0.3507284010913169,1,High Priority,35.07,21,1.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,637.9549244162466,223.74891060884212
+TP01952,High,0.35057322084376585,1,High Priority,35.06,15,1.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,332.09335710206324,116.4230378200892
+TP01462,High,0.3505148280343713,1,High Priority,35.05,18,0.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,346.43372108245734,121.43015617052488
+TP00466,High,0.3452714046982103,1,High Priority,34.53,7,0.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,656.0322763557657,226.50918558471975
+TP01918,High,0.34348354352387617,1,High Priority,34.35,13,0.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,288.3393868142882,99.03983432047333
+TP01023,High,0.34268090812009755,1,High Priority,34.27,6,0.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,397.25631440509665,136.13215457678152
+TP01313,High,0.34126416572698165,1,High Priority,34.13,24,1.0,No,False,True,15% loyalty discount on the next three recharges,Unknown,Pending 180-day offer-history verification,262.62213760325176,89.62352469061028
+TP01444,High,0.34006722325515326,1,High Priority,34.01,8,0.0,No,False,True,Free add-on pack for 2 months,Unknown,Pending 180-day offer-history verification,544.947794482775,185.31888328877722
+TP01336,Low,0.23134839161394535,0,High Priority,33.13,46,1.0,Yes,True,True,Retention desk review required for closure request,Unknown,Pending 180-day offer-history verification,574.6544111903843,132.9453737627542
+TP01101,Low,0.20262438054199391,0,High Priority,30.26,39,0.0,Yes,True,True,Retention desk review required for closure request,Unknown,Pending 180-day offer-history verification,302.9541802839109,61.38590311263499
+TP02316,Low,0.18563724396269063,0,High Priority,28.56,5,1.0,Yes,True,True,Retention desk review required for closure request,Unknown,Pending 180-day offer-history verification,911.5626391749294,169.2199760357905
+TP00818,Low,0.17380084200029555,0,High Priority,27.38,30,1.0,Yes,True,True,Retention desk review required for closure request,Unknown,Pending 180-day offer-history verification,350.3740968670794,60.89531305059152
+TP02049,Low,0.1340277018411178,0,High Priority,23.4,41,0.0,Yes,True,True,Retention desk review required for closure request,Unknown,Pending 180-day offer-history verification,679.2160782096192,91.03377001597221
+TP00493,Low,0.13061840709492845,0,High Priority,23.06,38,1.0,Yes,True,True,Retention desk review required for closure request,Unknown,Pending 180-day offer-history verification,365.1122404280505,47.69037925557249
+TP01884,Low,0.12070608744635541,0,High Priority,22.07,47,0.0,Yes,True,True,Retention desk review required for closure request,Unknown,Pending 180-day offer-history verification,793.624351940709,95.79529042491237
+TP00929,Low,0.11993745944760943,0,High Priority,21.99,15,0.0,Yes,True,True,Retention desk review required for closure request,Unknown,Pending 180-day offer-history verification,224.93094001752632,26.97764549686473
+TP01311,Low,0.110952832234182,0,High Priority,21.1,14,0.0,Yes,True,True,Retention desk review required for closure request,Unknown,Pending 180-day offer-history verification,499.6832187838039,55.44126834395545
+TP02204,Low,0.0768976718293413,0,High Priority,17.69,12,0.0,Yes,True,True,Retention desk review required for closure request,Unknown,Pending 180-day offer-history verification,623.8433149287963,47.97209850432299
+TP00436,Low,0.04863445011104555,0,High Priority,14.86,27,1.0,Yes,True,True,Retention desk review required for closure request,Unknown,Pending 180-day offer-history verification,1003.8028933303596,48.81940173699855
+TP01461,Low,0.33662506357846156,0,Normal,33.66,8,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,944.0670262603228,317.79662273721027
+TP00727,Low,0.33288633694112546,0,Normal,33.29,31,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,670.5424529701547,223.2144209327517
+TP00789,Low,0.32934715412898474,0,Normal,32.93,50,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,1070.1004604974755,352.4345412969596
+TP01194,Low,0.3272281156241194,0,Normal,32.72,9,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,793.3466057358144,259.6053148317217
+TP02140,Low,0.3225951377417955,0,Normal,32.26,20,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,521.4056728567296,168.20293485457023
+TP02226,Low,0.32013533655888954,0,Normal,32.01,7,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,709.3540496893077,227.08929743669776
+TP01246,Low,0.3167013184983307,0,Normal,31.67,26,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,971.2348855589278,307.59136882808775
+TP00577,Low,0.3151398349252124,0,Normal,31.51,6,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,231.00818936854807,72.79988266397645
+TP02285,Low,0.31195714975919886,0,Normal,31.2,25,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,632.8840430295696,197.4327021915827
+TP00033,Low,0.3096601823232566,0,Normal,30.97,37,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,636.9182979760658,197.2282362762868
+TP01547,Low,0.30575238507719255,0,Normal,30.58,45,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,627.2274107572674,191.77627682482645
+TP01604,Low,0.3056129616619702,0,Normal,30.56,6,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,394.1163895900181,120.44707706212833
+TP00887,Low,0.30130007974883954,0,Normal,30.13,2,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,522.3181616592002,157.37450376218428
+TP00668,Low,0.2929107548347322,0,Normal,29.29,8,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,680.2399736202849,199.24960414187598
+TP01442,Low,0.2925528583563416,0,Normal,29.26,0,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,433.9834903995573,126.96311059585241
+TP00927,Low,0.29210532306490294,0,Normal,29.21,6,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,657.0091733906361,191.91587684987658
+TP02375,Low,0.29197127337645923,0,Normal,29.2,14,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,627.6521320980146,183.2563922461069
+TP00280,Low,0.29088051151479005,0,Normal,29.09,33,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,572.84427554083,166.62923588763599
+TP01231,Low,0.289667475806563,0,Normal,28.97,19,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,393.7896516731726,114.06805439891359
+TP02329,Low,0.2863997744276844,0,Normal,28.64,40,2.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,490.22639610977086,140.40072926433504
+TP02000,Low,0.2847688951964772,0,Normal,28.48,37,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,279.4489505650334,79.57836891621953
+TP00374,Low,0.2797147450399787,0,Normal,27.97,19,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,993.7852681947159,277.9763929175718
+TP01034,Low,0.2790175966192577,0,Normal,27.9,24,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,786.1347465207101,219.34542759309787
+TP00200,Low,0.27316665174303006,0,Normal,27.32,17,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,408.53932047386496,111.59931827921842
+TP02030,Low,0.26967112112069885,0,Normal,26.97,31,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,1245.8698124439425,335.9751090921928
+TP00337,Low,0.2658816974947255,0,Normal,26.59,10,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,600.0864932188326,159.5520154606803
+TP02399,Low,0.2648457260118605,0,Normal,26.48,31,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,304.9602827812686,80.76742749798736
+TP01565,Low,0.2641632419175737,0,Normal,26.42,48,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,935.8039116309506,247.20499509557854
+TP02137,Low,0.26276977902527743,0,Normal,26.28,48,2.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,735.4960202410914,193.26612671272255
+TP00933,Low,0.26176321505619266,0,Normal,26.18,18,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,539.092666193365,141.11462951599006
+TP01874,Low,0.25955371423277934,0,Normal,25.96,27,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,407.2028978770087,105.69102459032875
+TP01494,Low,0.2585094551302029,0,Normal,25.85,38,2.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,1084.9137499842059,280.46046237168224
+TP01292,Low,0.25790671964759115,0,Normal,25.79,17,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,857.4616243402456,221.14511475728784
+TP02213,Low,0.2558555159045913,0,Normal,25.59,4,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,335.75173009464794,85.90393211922525
+TP02256,Low,0.2551538456938687,0,Normal,25.52,6,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,1029.4114214241347,262.6582829775597
+TP00589,Low,0.25504271242956866,0,Normal,25.5,36,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,1067.4931905940437,272.2563588291994
+TP01447,Low,0.2540422953865177,0,Normal,25.4,43,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,538.7659282765196,136.869333095415
+TP01612,Low,0.2538740920422251,0,Normal,25.39,48,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,505.4075760041718,128.309889469321
+TP00507,Low,0.2526973275531942,0,Normal,25.27,29,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,336.31147909157994,84.98501199190419
+TP00433,Low,0.25261930783153025,0,Normal,25.26,6,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,531.7346193887698,134.32643150005322
+TP01014,Low,0.2511184871506875,0,Normal,25.11,27,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,550.8714352666121,138.33400143867954
+TP02352,Low,0.24839617042224485,0,Normal,24.84,17,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,382.3670914462453,94.97852121073963
+TP02283,Low,0.24505918870044183,0,Normal,24.51,28,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,829.8549892918682,203.36359041487904
+TP01235,Low,0.24267290173486708,0,Normal,24.27,6,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,684.7934602941345,166.1808160986381
+TP00276,Low,0.24232580332040554,0,Normal,24.23,31,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,395.4690162536848,95.83234705200468
+TP01240,Low,0.238778067010351,0,Normal,23.88,19,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,571.9874118816422,136.57804856335198
+TP01040,Low,0.23598528140181677,0,Normal,23.6,19,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,541.2785314717155,127.73376656611491
+TP00776,Low,0.23475920025896893,0,Normal,23.48,26,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,674.2835451913073,158.29426581689364
+TP01901,Low,0.23439289002092867,0,Normal,23.44,37,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,577.9372068792878,135.4643721710596
+TP00146,Low,0.23418138991313062,0,Normal,23.42,3,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,667.0877337213842,156.21953267687414
+TP01349,Low,0.23376554230636284,0,Normal,23.38,31,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,364.10587246370574,85.11540673340956
+TP00098,Low,0.23141378832426238,0,Normal,23.14,15,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,730.2869468076788,168.99846892452402
+TP00735,Low,0.23074145184951847,0,Normal,23.07,47,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,804.0887483688807,185.53660521449765
+TP00998,Low,0.22894675481718396,0,Normal,22.89,29,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,939.8455875551404,215.1745972999989
+TP00893,Low,0.22680117118462645,0,Normal,22.68,24,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,1224.6599566670384,277.7543124749982
+TP00816,Low,0.2255530079794717,0,Normal,22.56,36,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,1156.5481495883405,260.8629140127422
+TP00262,Low,0.22397196852933338,0,Normal,22.4,12,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,844.8529333679807,189.22337460420835
+TP01980,Low,0.22282151641074693,0,Normal,22.28,14,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,389.64667560941524,86.82166312369631
+TP00097,Low,0.2176898694795055,0,Normal,21.77,14,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,436.26719868423334,94.97094953976024
+TP01423,Low,0.21053410702214953,0,Normal,21.05,34,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,793.8269522198443,167.12764851571947
+TP01808,Low,0.20949007684189233,0,Normal,20.95,12,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,563.1198131305298,117.96801292390674
+TP00974,Low,0.20750443485529432,0,Normal,20.75,47,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,339.8162435169801,70.51337756564003
+TP01960,Low,0.20658906627273824,0,Normal,20.66,35,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,541.5268067471359,111.87351736754836
+TP00538,Low,0.20586039116865137,0,Normal,20.59,11,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,232.9457793714784,47.9543092624989
+TP01401,Low,0.20189231130284524,0,Normal,20.19,41,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,1003.2171424447342,202.54182762680313
+TP00767,Low,0.19878888533260333,0,Normal,19.88,40,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,302.30070445022,60.094020072919996
+TP00861,Low,0.19554883632916925,0,Normal,19.55,22,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,235.27861978568154,46.00846031222308
+TP00573,Low,0.19219957875175722,0,Normal,19.22,47,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,742.2454786619188,142.6592683292172
+TP00049,Low,0.190892044176372,0,Normal,19.09,24,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,978.4687947258128,186.78190838800134
+TP00679,Low,0.18937950513130788,0,Normal,18.94,20,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,547.760981381008,103.73470358417485
+TP00102,Low,0.18667285459281346,0,Normal,18.67,44,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,799.3184506852409,149.2110569181189
+TP00850,Low,0.18534617713822343,0,Normal,18.53,34,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,523.6405298470308,97.05477040178096
+TP01381,Low,0.1845226775741515,0,Normal,18.45,8,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,762.0781286540711,140.6206968199479
+TP00618,Low,0.18276204758048295,0,Normal,18.28,36,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,1080.2119647949933,197.42175050686953
+TP01341,Low,0.18136027663454976,0,Normal,18.14,34,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,1195.6263365755963,216.83912315290345
+TP01863,Low,0.17770096009808398,0,Normal,17.77,18,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,375.2540032014044,66.68299664953904
+TP00963,Low,0.1759934671034585,0,Normal,17.6,36,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,398.55663264114656,70.14336361559482
+TP01025,Low,0.17273485728418939,0,Normal,17.27,38,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,575.8862169320068,99.47562349368194
+TP01393,Low,0.16927242798771114,0,Normal,16.93,19,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,574.752394614286,97.28973332811127
+TP00579,Low,0.16722287492923,0,Normal,16.72,21,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,399.27768109778805,66.7683617282484
+TP02065,Low,0.16387406109071762,0,Normal,16.39,39,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,332.42009501890874,54.47503095891081
+TP01117,Low,0.16299557672077591,0,Normal,16.3,34,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,757.4655437996432,123.463533157739
+TP00096,Low,0.16246743803585434,0,Normal,16.25,32,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,686.6002792280228,111.55018832087909
+TP01866,Low,0.16240244125563477,0,Normal,16.24,40,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,1083.302897898121,175.93103523795853
+TP01484,Low,0.16136546495387938,0,Normal,16.14,41,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,674.4633079723003,108.83508528528178
+TP01733,Low,0.16089607097916728,0,Normal,16.09,27,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,235.3047739994899,37.85961361915884
+TP01907,Low,0.15753660103920217,0,Normal,15.75,29,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,1046.114884294568,164.80138316828447
+TP00063,Low,0.15502116808674785,0,Normal,15.5,54,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,1335.6880258503845,207.05991796680885
+TP00987,Low,0.1543211321411377,0,Normal,15.43,29,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,751.7599198153902,116.01244192424191
+TP01296,Low,0.15378114238348112,0,Normal,15.38,27,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,977.6796560146906,150.348694387028
+TP00859,Low,0.153168138476186,0,Normal,15.32,54,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,1145.2243603316765,175.41188340958374
+TP01031,Low,0.15168107552166626,0,Normal,15.17,39,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,552.2012244321364,83.75847562624747
+TP02125,Low,0.15162454449384072,0,Normal,15.16,43,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,847.0803693805885,128.43817515700607
+TP01387,Low,0.1483544027884749,0,Normal,14.84,34,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,230.30903853857228,34.16735986917774
+TP00482,Low,0.14833006773867233,0,Normal,14.83,26,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,968.9543535723415,143.72506490106687
+TP00485,Low,0.1456110413070725,0,Normal,14.56,24,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,800.8133736576708,116.6072692309232
+TP01825,Low,0.14542083137853654,0,Normal,14.54,33,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,379.97862588875944,55.2568076828173
+TP00940,Low,0.13989464816959907,0,Normal,13.99,24,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,321.47124784467945,44.97210711387341
+TP00011,Low,0.13958327404729637,0,Normal,13.96,5,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,498.5874941630449,69.59447483431506
+TP00713,Low,0.1366595424507534,0,Normal,13.67,18,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,1057.1837648444798,144.47424959001148
+TP02357,Low,0.1356468554982143,0,Normal,13.56,17,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,1064.973166421154,144.46026121500603
+TP01628,Low,0.13448672870068576,0,Normal,13.45,39,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,388.9931997757243,52.31442292464949
+TP01363,Low,0.13390603904380985,0,Normal,13.39,38,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,618.0894867789541,82.76591494919101
+TP01705,Low,0.13256806521969017,0,Normal,13.26,18,2.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,1162.884411908142,154.1613365607996
+TP02130,Low,0.13126220311860942,0,Normal,13.13,45,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,913.9249505186069,119.96380249013845
+TP01249,Low,0.12962819204180806,0,Normal,12.96,28,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,1154.4938429253937,149.65494958181793
+TP01810,Low,0.1284406567748068,0,Normal,12.84,29,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,728.190281864113,93.52923805965835
+TP00094,Low,0.12637186364235378,0,Normal,12.64,31,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,345.00263177736537,43.59862553922241
+TP00758,Low,0.12479336284692884,0,Normal,12.48,22,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,407.60809843527943,50.86678532738051
+TP00287,Low,0.12432329720921077,0,Normal,12.43,38,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,558.1992235953713,69.39716797699805
+TP02190,Low,0.1240691728957612,0,Normal,12.41,41,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,1306.0270841390602,162.03770010859594
+TP00338,Low,0.12140112517456834,0,Normal,12.14,31,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,310.6094940758772,37.70834207071491
+TP02154,Low,0.12074302384301439,0,Normal,12.07,5,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,507.1740299935967,61.237725996074545
+TP00045,Low,0.12042279548123896,0,Normal,12.04,4,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,516.8453964299185,62.239967469699955
+TP00710,Low,0.11876015561889378,0,Normal,11.88,25,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,220.86310987952822,26.229737299765606
+TP01788,Low,0.11846585457421115,0,Normal,11.85,37,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,1188.2641855089735,140.76873219624952
+TP01934,Low,0.11794164908874187,0,Normal,11.79,5,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,496.50292902426196,58.558374226512015
+TP02048,Low,0.11587380964779767,0,Normal,11.59,25,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,367.88053987636033,42.627719650762415
+TP00860,Low,0.11450193642803451,0,Normal,11.45,48,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,1209.5868666651663,138.50003851108033
+TP01969,Low,0.11390752361689256,0,Normal,11.39,40,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,614.8254243261654,70.03324154169867
+TP01422,Low,0.1112556538227758,0,Normal,11.13,44,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,1185.9247116634385,131.94082918070274
+TP02033,Low,0.1098620738774726,0,Normal,10.99,42,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,663.2595520913188,72.86706991179585
+TP01327,Low,0.10714278741012857,0,Normal,10.71,9,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,1005.7492664224068,107.7587798401887
+TP01877,Low,0.10682161246927101,0,Normal,10.68,43,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,441.10401152963067,47.11944177825906
+TP02128,Low,0.10317337096626385,0,Normal,10.32,20,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,1195.9825454219163,123.39355082799187
+TP02319,Low,0.10137541658102955,0,Normal,10.14,26,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,770.3781351906113,78.09740437986493
+TP00674,Low,0.10134570204346365,0,Normal,10.13,34,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,379.32183333940253,38.44263750019547
+TP00775,Low,0.09966928148800043,0,Normal,9.97,47,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,1029.9897513320664,102.65833845527129
+TP01749,Low,0.099088456552242,0,Normal,9.91,27,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,1134.7786971396197,112.44346962792898
+TP00020,Low,0.09853858769290794,0,Normal,9.85,4,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,600.5373687733882,59.1761041757447
+TP01489,Low,0.09790736875235981,0,Normal,9.79,3,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,630.9771297459076,61.777310516338154
+TP00019,Low,0.09760605781811205,0,Normal,9.76,34,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,645.5886064998643,63.01335885274015
+TP00174,Low,0.09563331591468734,0,Normal,9.56,6,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,385.02666977729393,36.82137714639195
+TP00064,Low,0.0922789226459216,0,Normal,9.23,16,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,800.4979479992467,73.86908822164145
+TP01340,Low,0.08890270614444437,0,Normal,8.89,19,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,486.9067085136994,43.287324026752046
+TP00169,Low,0.08837872597432428,0,Normal,8.84,29,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,558.2556362850157,49.33792190285545
+TP01551,Low,0.08783899418160454,0,Normal,8.78,19,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,916.288049408646,80.48582064067983
+TP01840,Low,0.0847567171476935,0,Normal,8.48,8,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,650.1576272838793,55.10522611711529
+TP01984,Low,0.0820181718909813,0,Normal,8.2,46,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,909.4365033018892,74.59031945174733
+TP00997,Low,0.07816584768412717,0,Normal,7.82,7,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,651.6605457990645,50.93759896468485
+TP01495,Low,0.07714639623492354,0,Normal,7.71,32,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,325.2613317777829,25.092739581227768
+TP01070,Low,0.0759669516438939,0,Normal,7.6,17,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,1030.0648972578256,78.25089024005777
+TP00825,Low,0.0752957517458007,0,Normal,7.53,19,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,249.54383784031631,18.789590863718804
+TP02315,Low,0.07505587339450996,0,Normal,7.51,35,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,226.08759983338962,16.96920226916352
+TP02274,Low,0.07510737231553177,0,Normal,7.51,8,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,629.7138597386551,47.29615331564172
+TP00154,Low,0.07482468193825598,0,Normal,7.48,24,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,233.97498483396566,17.507103821709748
+TP00474,Low,0.07459330016417216,0,Normal,7.46,15,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,831.2109326712008,62.00276660048438
+TP00768,Low,0.07399733939302401,0,Normal,7.4,43,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,1097.6955703061317,81.22655166616188
+TP00657,Low,0.07326113472330242,0,Normal,7.33,41,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,1315.999034278419,96.41158254600714
+TP01496,Low,0.07242358365318347,0,Normal,7.24,54,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,865.6160178523568,62.69101408046571
+TP02259,Low,0.07017577318676088,0,Normal,7.02,27,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,759.0045666756348,53.26373231874508
+TP02157,Low,0.06937443159649473,0,Normal,6.94,24,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,1211.1420936079685,84.02229432664143
+TP00496,Low,0.06879798720128516,0,Normal,6.88,21,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,388.82007042606335,26.7500382287751
+TP01988,Low,0.06845640277586588,0,Normal,6.85,37,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,521.1386643451945,35.67527830849141
+TP00979,Low,0.06841820514245939,0,Normal,6.84,21,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,308.75700014570396,21.124599775139135
+TP00359,Low,0.06807872678805596,0,Normal,6.81,36,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,997.2976059229247,67.89475124000909
+TP02208,Low,0.06756038533983826,0,Normal,6.76,49,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,1248.1544486925563,84.32579551730248
+TP01247,Low,0.06731009555149793,0,Normal,6.73,38,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,291.77989533240384,19.639732634830168
+TP01011,Low,0.06721988220190439,0,Normal,6.72,31,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,804.0625941550724,54.048992862061624
+TP00393,Low,0.06677446864630637,0,Normal,6.68,6,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,1115.5854685721329,74.49262689344489
+TP01668,Low,0.06413515431085114,0,Normal,6.41,45,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,590.4258644758703,37.867053927277624
+TP02042,Low,0.06291636666579342,0,Normal,6.29,6,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,706.8340255164181,44.471428721249744
+TP00869,Low,0.06109931654345692,0,Normal,6.11,47,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,540.9713143373466,33.05297757562747
+TP00275,Low,0.060984874690000135,0,Normal,6.1,38,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,359.316841543951,21.912892555564486
+TP00985,Low,0.059996648340167345,0,Normal,6.0,43,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,794.9728743423482,47.69570798188991
+TP00721,Low,0.05935795273547166,0,Normal,5.94,27,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,399.6348298155847,23.721505339641737
+TP00924,Low,0.059428174888798375,0,Normal,5.94,55,2.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,1326.346714046574,78.82236448554285
+TP01429,Low,0.059385199999707344,0,Normal,5.94,22,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,564.327575584216,33.51270594141863
+TP00060,Low,0.05672441384818315,0,Normal,5.67,32,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,270.0814845474146,15.32021390219923
+TP01865,Low,0.05499542186561018,0,Normal,5.5,15,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,941.3779769997999,51.77147898009868
+TP00306,Low,0.053843657730242855,0,Normal,5.38,39,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,369.2323789936654,19.88082183745823
+TP01667,Low,0.05361974544952962,0,Normal,5.36,27,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,273.747430842808,14.678267559254078
+TP00641,Low,0.05265473535405601,0,Normal,5.27,31,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,290.6983814422997,15.306646342696718
+TP00448,Low,0.05123715612700243,0,Normal,5.12,23,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,698.1307730258497,35.77023541459036
+TP01300,Low,0.0477004919389813,0,Normal,4.77,30,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,619.4487468739527,29.54800995687305
+TP00283,Low,0.04605282243915703,0,Normal,4.61,47,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,1333.6296149254101,61.417407855761276
+TP00581,Low,0.04394044216676436,0,Normal,4.39,26,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,1340.3603401101227,58.89602600723346
+TP01765,Low,0.04312938210277744,0,Normal,4.31,34,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,983.1001128163555,42.400500410940204
+TP00875,Low,0.04190071495884567,0,Normal,4.19,31,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,519.7565667520533,21.77817175146603
+TP02094,Low,0.04175018490054508,0,Normal,4.18,40,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,568.6523077651218,23.7413389933155
+TP00525,Low,0.04163545239127452,0,Normal,4.16,28,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,801.2755614706477,33.361470491902914
+TP00016,Low,0.04149495558687967,0,Normal,4.15,44,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,1316.032609469921,54.60871468083973
+TP02325,Low,0.04087183837654263,0,Normal,4.09,38,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,1337.79542848731,54.678158534010926
+TP01408,Low,0.040916589599472156,0,Normal,4.09,36,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,385.7814457505525,15.784861090866388
+TP01937,Low,0.040364033722325714,0,Normal,4.04,22,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,346.47513949159946,13.985134214386427
+TP02244,Low,0.040252920657884446,0,Normal,4.03,29,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,248.24020288860038,9.992393190971969
+TP01588,Low,0.03920251296100856,0,Normal,3.92,33,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,986.6721799498748,38.68002892275154
+TP00041,Low,0.03829820466140135,0,Normal,3.83,58,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,754.2047980625206,28.88468971280929
+TP00158,Low,0.0372180110206829,0,Normal,3.72,45,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,788.4326496319879,29.343895043069548
+TP01256,Low,0.03712121114341735,0,Normal,3.71,34,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,609.3788133106922,22.620879595231308
+TP00690,Low,0.035192518772603154,0,Normal,3.52,28,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,1198.24023991036,42.16909213713385
+TP02098,Low,0.035114265889326944,0,Normal,3.51,53,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,1083.6296358149664,38.050859157561256
+TP01244,Low,0.03434913211423518,0,Normal,3.43,47,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,627.2568816867418,21.545729498621082
+TP01976,Low,0.033378693894866765,0,Normal,3.34,31,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,641.790683345635,21.422134763971314
+TP00156,Low,0.03236746414000621,0,Normal,3.24,33,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,757.360139398048,24.51382715303642
+TP01706,Low,0.03187344750850832,0,Normal,3.19,48,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,885.2829594725415,28.21701993892495
+TP01483,Low,0.03135022987735275,0,Normal,3.14,43,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,789.4552216631432,24.749602677016014
+TP01580,Low,0.03031494694183536,0,Normal,3.03,37,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,904.3810384356611,27.41626319537903
+TP00432,Low,0.029548088864482142,0,Normal,2.95,47,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,1022.5190921294823,30.213484999871543
+TP02079,Low,0.029068324191086296,0,Normal,2.91,34,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,376.85396526901457,10.95451323513609
+TP00552,Low,0.02810816726645646,0,Normal,2.81,50,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,1316.2506262695051,36.99739276776132
+TP01611,Low,0.026939898318810777,0,Normal,2.69,48,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,956.972984219959,25.780754888734606
+TP01012,Low,0.026013768597041596,0,Normal,2.6,38,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,998.0262276823748,25.962423340707648
+TP01796,Low,0.024820933793238163,0,Normal,2.48,27,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,1243.181550729781,30.856926963639047
+TP02310,Low,0.024643486113147716,0,Normal,2.46,48,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,1113.1295479814128,27.43139255781434
+TP00122,Low,0.02375277399056812,0,Normal,2.38,54,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,1336.7662230248227,31.75190597373399
+TP02050,Low,0.02375508317932015,0,Normal,2.38,23,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,1120.6378866375264,26.620846210971983
+TP00671,Low,0.018638025435132793,0,Normal,1.86,42,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,739.0270912054151,13.77400572313873
+TP00621,Low,0.018270534462118442,0,Normal,1.83,48,1.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,995.6974915301992,18.19192533284739
+TP02284,Low,0.01786709623518453,0,Normal,1.79,57,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,919.8298580663293,16.434688594067232
+TP01649,Low,0.016872176677409173,0,Normal,1.69,41,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,825.914613507246,13.934977279548368
+TP02227,Low,0.015695272558644797,0,Normal,1.57,29,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,1228.404365603857,19.28014133038169
+TP00039,Low,0.01267370297267763,0,Normal,1.27,32,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,767.9896696331253,9.733272959015052
+TP01271,Low,0.00914549755974906,0,Normal,0.91,53,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,1292.0993416946303,11.816891376421609
+TP02343,Low,0.00886500761512502,0,Normal,0.89,48,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,1235.2900614671773,10.95085580179478
+TP00126,Low,0.005348539092147195,0,Normal,0.53,60,0.0,No,False,False,No retention action required,Unknown,Not eligible - no high risk or closure request,1315.4991670119125,7.035998720450285

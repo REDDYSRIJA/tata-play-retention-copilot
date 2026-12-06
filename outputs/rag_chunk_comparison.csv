@@ -1,0 +1,3 @@
+chunk_size,total_questions,answerable_questions,unanswerable_questions,retrieval_accuracy,answer_accuracy,abstention_accuracy,overall_correct_answers,overall_accuracy
+80,16,12,4,0.75,0.5,0.75,9,0.5625
+150,16,12,4,0.8333333333333334,0.8333333333333334,1.0,14,0.875
