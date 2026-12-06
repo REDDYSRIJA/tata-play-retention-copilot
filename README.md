@@ -102,7 +102,7 @@ tata-play-retention-copilot/
 ### Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/tata-play-retention-copilot.git
+git clone https://github.com/REDDYSRIJA/tata-play-retention-copilot.git
 cd tata-play-retention-copilot
 ```
 
